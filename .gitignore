@@ -1,0 +1,9 @@
+@"
+config/db.php
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.zip
+"@ | Set-Content -Encoding ascii .gitignore

@@ -1,0 +1,142 @@
+.page-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.page-top .btn {
+    margin-top: 0;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.summary-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.summary-label {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.summary-value {
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.empty-note {
+    color: #6b7280;
+    background-color: #ffffff;
+    border: 1px dashed #d1d5db;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Merchant table */
+.table-wrap {
+    overflow-x: auto;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.job-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.job-table th,
+.job-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+}
+
+.job-table th {
+    background-color: #f9fafb;
+}
+
+/* Status badges */
+.status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-picked-up {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.status-on-the-way {
+    background-color: #ede9fe;
+    color: #5b21b6;
+}
+
+.status-delivered {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Rider job cards */
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.job-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.job-card p {
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+
+.job-card-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.job-actions .btn {
+    margin-top: 10px;
+}
+
+.done-note {
+    display: block;
+    margin-top: 10px;
+    color: #166534;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .summary-grid,
+    .job-grid {
+        grid-template-columns: 1fr;
+    }
+}
