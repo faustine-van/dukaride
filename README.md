@@ -6,9 +6,15 @@ Merchants post delivery jobs, riders claim them, and both see the same status
 
 Built with plain PHP (mysqli), MySQL, HTML, CSS and JavaScript.
 
+## Live site
+
+**[Open DukaRide online](https://dukaride.infinityfree.io/)**
+
+You can register a Merchant or a Rider account and try it right away.
+
 ## Download (no GitHub needed)
 
-**[Download the project ZIP from Google Drive](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)**
+**[Download the project ZIP from Google Drive](https://drive.google.com/file/d/1gwFM_pfNstkGa47eiOKK-h8iTsBxG4QW/view?usp=sharing)**
 
 On GitHub you can also click the green **Code** button, then **Download ZIP**.
 
