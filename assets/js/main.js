@@ -14,7 +14,6 @@ for (var i = 0; i < confirmButtons.length; i++) {
     });
 }
 
-// 3. Hide alert messages after 5 seconds
 var alerts = document.querySelectorAll('.alert');
 for (var j = 0; j < alerts.length; j++) {
     (function (box) {

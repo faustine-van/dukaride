@@ -1,7 +1,5 @@
 <?php
-// Shared job logic (used by both merchant and rider pages)
 
-// The order a delivery moves through. Returns null when it is finished.
 function next_status($status) {
     $steps = [
         'Pending' => 'Picked Up',
@@ -11,7 +9,6 @@ function next_status($status) {
     return $steps[$status] ?? null;
 }
 
-// '' means "Any Available Rider" (NULL). Returns false if the rider does not exist.
 function resolve_rider_id($value) {
     if ($value === '') {
         return null;
@@ -35,7 +32,6 @@ function create_job($merchant_id, $rider_id, $post) {
     ]);
 }
 
-// Check the form, then save the job. Returns '' on success or an error message.
 function process_job_form($merchant_id, $post) {
     $error = validate_job_input($post);
     if ($error !== '') {

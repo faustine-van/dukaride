@@ -1,5 +1,4 @@
 <?php
-// Form checks. Each function returns an error message, or '' if all is OK.
 
 function validate_registration($post) {
     $name = trim($post['name'] ?? '');

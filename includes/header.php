@@ -19,7 +19,7 @@ $home = $user ? BASE_URL . '/' . $user['role'] . '/dashboard.php' : BASE_URL . '
 </head>
 <body<?= !empty($auto_refresh) ? ' data-refresh="30"' : '' ?>>
 <header class="site-header">
-    <div class="header-inner">
+    <div class="header-inner" style="">
         <a class="logo" href="<?= BASE_URL ?>/">
             <span class="logo-icon"><i class="fa-solid fa-motorcycle"></i></span>
             <span class="logo-text"><?= APP_NAME ?></span>

@@ -1,5 +1,4 @@
 <?php
-// Database queries for the rider side
 
 const RIDER_JOB_SELECT = 'SELECT j.*, m.name AS merchant_name, m.phone AS merchant_phone
                           FROM jobs j JOIN users m ON m.id = j.merchant_id';
@@ -14,13 +13,11 @@ function get_open_jobs() {
     return db_select(RIDER_JOB_SELECT . ' WHERE j.rider_id IS NULL ORDER BY j.id DESC');
 }
 
-// Only works if nobody else has taken the job yet
 function claim_job($job_id, $rider_id) {
     $sql = 'UPDATE jobs SET rider_id = ? WHERE id = ? AND rider_id IS NULL';
     return db_execute($sql, 'ii', [$rider_id, $job_id]) > 0;
 }
 
-// Moves the job one step forward: Pending -> Picked Up -> On the Way -> Delivered
 function update_job_status($job_id, $rider_id) {
     $rows = db_select('SELECT status FROM jobs WHERE id = ? AND rider_id = ?', 'ii', [$job_id, $rider_id]);
     if (count($rows) === 0 || next_status($rows[0]['status']) === null) {

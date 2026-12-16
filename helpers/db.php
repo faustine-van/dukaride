@@ -1,8 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/db.php';
 
-// Run a SELECT query and return all rows as an array.
-// Example: db_select('SELECT * FROM users WHERE id = ?', 'i', [5]);
+
 function db_select($sql, $types = '', $params = []) {
     global $conn;
     $stmt = mysqli_prepare($conn, $sql);
@@ -16,7 +15,6 @@ function db_select($sql, $types = '', $params = []) {
     return $rows;
 }
 
-// Run INSERT / UPDATE / DELETE and return the number of rows changed.
 function db_execute($sql, $types = '', $params = []) {
     global $conn;
     $stmt = mysqli_prepare($conn, $sql);
