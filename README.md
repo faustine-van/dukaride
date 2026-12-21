@@ -130,15 +130,15 @@ Rules:
 
 ## Team
 
+## Team
+
 | Name |
-| --- | --- | --- |
-| MUHAYEMARIYA Faustine ([@faustine-van](https://github.com/faustine-van)) | 
+| --- |
+| MUHAYEMARIYA Faustine ([GitHub](https://github.com/faustine-van)) |
 | Jesca |
 | NSHUTI MABANO Dabine |
 | TUMUKUNDE Alliance |
 | IRADUKUNDA Gemma |
-| TUMUKUNDE Alliance |
-| IRADUKUNDA Gemma |
 | IKIREZI Dorcas |
 | Ton Nadege |
-|TUYISHIMIRE Jean Claude|
+| TUYISHIMIRE Jean Claude |
