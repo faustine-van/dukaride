@@ -9,7 +9,7 @@
                 until it arrives.
             </p>
             <div class="home-buttons">
-                <a class="home-btn home-btn-big" href="<?= BASE_URL ?>/register.php">Create account &rarr;</a>
+                <a class="home-btn home-btn-big" href="<?= BASE_URL ?>/register.php">Create account</a>
                 <a class="home-btn home-btn-light home-btn-big" href="<?= BASE_URL ?>/login.php">Sign in</a>
             </div>
         </div>
